@@ -1,0 +1,32 @@
+﻿@model List<MiProyecto.Models.Usuario>
+
+<h2>Usuarios desde API Pública</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Email</th>
+            <th>Ciudad</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var usuario in Model)
+        {
+            <tr>
+                <td>@usuario.Id</td>
+                <td>@usuario.Name</td>
+                <td>@usuario.Email</td>
+                <td>@usuario.Address?.City</td>
+            </tr>
+        }
+    </tbody>
+
+
+
+
+
+
+
+</table>
